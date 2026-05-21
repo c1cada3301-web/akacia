@@ -1,0 +1,52 @@
+id: frontend
+slug: frontend
+title: Frontend Developer
+description: Дорожная карта для входа во frontend-разработку
+level: beginner
+tags:
+  - frontend
+  - javascript
+  - html
+  - css
+
+nodes:
+  - id: html-css
+    label: HTML & CSS
+    description: Основы вёрстки, семантика, flexbox, grid
+    resources:
+      - https://developer.mozilla.org/ru/docs/Web/HTML
+      - https://developer.mozilla.org/ru/docs/Web/CSS
+
+  - id: javascript
+    label: JavaScript
+    description: Язык браузера — DOM, async, ES6+
+    resources:
+      - https://developer.mozilla.org/ru/docs/Web/JavaScript
+
+  - id: git
+    label: Git
+    description: Версионирование, ветки, pull requests
+    resources:
+      - https://git-scm.com/doc
+
+  - id: typescript
+    label: TypeScript
+    description: Типизация для масштабируемых проектов
+    resources:
+      - https://www.typescriptlang.org/docs/
+
+  - id: react
+    label: React
+    description: Компоненты, hooks, роутинг, state management
+    resources:
+      - https://react.dev/
+
+edges:
+  - source: html-css
+    target: javascript
+  - source: javascript
+    target: git
+  - source: javascript
+    target: typescript
+  - source: typescript
+    target: react
